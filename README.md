@@ -49,7 +49,7 @@
 
 ## 使用方法
 
-1. 到 [Releases 页面](https://github.com/rockyanyan/jpg-to-dwg-tool/releases/latest) 下载 `图片转DWG.exe`（单文件，约 65 MB）
+1. 到 [Releases 页面](https://github.com/rockyanyan/jpg-to-dwg-tool/releases/latest) 下载附件 `JpgToDwg.exe`（单文件，约 65 MB；GitHub 附件名不支持中文，故保留英文名，附件标签里写了中文说明）
 2. 双击运行（首次启动 Windows 可能弹出 SmartScreen 提示，选「更多信息 → 仍要运行」；这是未签名的个人开源小工具）
 3. 把图片拖进窗口，或点上传区选择，或直接 `Ctrl+V` 粘贴截图
 4. 选输出格式 `DWG` / `DXF`，需要的话指定输出目录
