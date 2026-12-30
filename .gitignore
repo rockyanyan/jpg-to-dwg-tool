@@ -1,5 +1,7 @@
 __pycache__/
 build/
+dist/
 *.pyc
 *.part
+*.exe
 gh_*.json
