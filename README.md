@@ -1,3 +1,18 @@
+<div align="center">
+
+<img src="docs/banner.png" alt="图片转 DWG · JPG to DWG Desktop" width="100%" />
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="badge" />
+<img src="https://img.shields.io/badge/v1.0.0-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="badge" />
+<img src="https://img.shields.io/badge/7%20files-0ea5e9?style=for-the-badge&logo=files&logoColor=white" alt="badge" />
+<img src="https://img.shields.io/badge/autocad-6366f1?style=for-the-badge" alt="badge" />
+<img src="https://img.shields.io/badge/cad-6366f1?style=for-the-badge" alt="badge" />
+<img src="https://img.shields.io/badge/dwg-6366f1?style=for-the-badge" alt="badge" />
+
+</div>
+
+---
+
 # 图片转 DWG · JPG to DWG Desktop
 
 > 把扫描的图纸、截图、手绘线稿，一键变成可在 AutoCAD 里继续编辑的 **DWG / DXF** 矢量文件。
